@@ -1,0 +1,100 @@
+{
+  "version": "1.0",
+  "generated": "2026-02-07T20:45:00Z",
+  "total_articles": 9,
+  "articles": [
+    {
+      "id": "design-system",
+      "title": "PUIUX Design System",
+      "path": "knowledge/puiux/design-system.md",
+      "tags": ["design", "ui", "branding", "guidelines"],
+      "category": "design",
+      "last_updated": "2026-02-07",
+      "description": "Visual identity, typography, colors, and component standards"
+    },
+    {
+      "id": "discovery-template",
+      "title": "Discovery Template",
+      "path": "knowledge/puiux/discovery-template.md",
+      "tags": ["presales", "discovery", "requirements", "questionnaire"],
+      "category": "presales",
+      "last_updated": "2026-02-07",
+      "description": "Client discovery questionnaire and requirements gathering"
+    },
+    {
+      "id": "engineering-standards",
+      "title": "Engineering Standards",
+      "path": "knowledge/puiux/engineering-standards.md",
+      "tags": ["engineering", "code-quality", "best-practices", "development"],
+      "category": "delivery",
+      "last_updated": "2026-02-07",
+      "description": "Coding standards, architecture patterns, and technical guidelines"
+    },
+    {
+      "id": "qa-checklist",
+      "title": "QA Checklist",
+      "path": "knowledge/puiux/qa-checklist.md",
+      "tags": ["qa", "testing", "quality", "checklist"],
+      "category": "qa",
+      "last_updated": "2026-02-07",
+      "description": "Quality assurance checklists and testing procedures"
+    },
+    {
+      "id": "pods",
+      "title": "Pods System",
+      "path": "knowledge/puiux/pods.md",
+      "tags": ["organization", "teams", "pods", "structure"],
+      "category": "organization",
+      "last_updated": "2026-02-07",
+      "description": "Pod organization structure and team composition"
+    },
+    {
+      "id": "delivery-playbook",
+      "title": "Delivery Playbook",
+      "path": "knowledge/puiux/delivery-playbook.md",
+      "tags": ["delivery", "project-management", "workflow", "stages"],
+      "category": "delivery",
+      "last_updated": "2026-02-07",
+      "description": "Complete delivery workflow from S0 to S5"
+    },
+    {
+      "id": "proposal-templates",
+      "title": "Proposal Templates",
+      "path": "knowledge/puiux/proposal-templates.md",
+      "tags": ["presales", "proposals", "templates", "sales"],
+      "category": "presales",
+      "last_updated": "2026-02-07",
+      "description": "Proposal templates for different project types"
+    },
+    {
+      "id": "sales-playbook",
+      "title": "Sales Playbook",
+      "path": "knowledge/puiux/sales-playbook.md",
+      "tags": ["presales", "sales", "workflow", "ps0-ps5"],
+      "category": "presales",
+      "last_updated": "2026-02-07",
+      "description": "Complete presales workflow from PS0 to PS5"
+    },
+    {
+      "id": "inspirations-index",
+      "title": "Inspirations Index",
+      "path": "knowledge/puiux/inspirations/index.md",
+      "tags": ["design", "inspiration", "references", "examples"],
+      "category": "design",
+      "last_updated": "2026-02-07",
+      "description": "Curated collection of design inspiration and references"
+    }
+  ],
+  "categories": {
+    "presales": 3,
+    "delivery": 2,
+    "design": 2,
+    "qa": 1,
+    "organization": 1
+  },
+  "tags": [
+    "design", "ui", "branding", "presales", "discovery", "requirements",
+    "engineering", "code-quality", "qa", "testing", "delivery", "project-management",
+    "sales", "proposals", "organization", "teams", "pods"
+  ]
+}
